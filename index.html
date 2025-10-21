@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Landing - Casa en Calera de Tango</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="" id="og-title">
+  <meta property="og:description" content="" id="og-description">
+  <meta property="og:image" content="" id="og-image">
+  <meta property="og:url" content="" id="og-url">
+</head>
+<body>
+  <header>
+    <nav id="navbar">
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#gallery">Galería</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#features">Ficha</a></li>
+        <li><a href="#description">Descripción</a></li>
+        <li><a href="#location">Ubicación</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="hero" class="section hero">
+    <div class="hero-content">
+      <h1 id="property-title">Título propiedad</h1>
+      <p id="property-subtitle">Subtítulo</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn">Solicitar información</a>
+        <a href="" id="whatsapp-link" class="btn btn-secondary">WhatsApp</a>
+      </div>
+    </div>
+  </main>
+
+  <section id="gallery" class="section">
+    <h2>Galería</h2>
+    <div class="gallery-grid" id="gallery-container"></div>
+    <div id="lightbox" class="lightbox hidden">
+      <span class="close">&times;</span>
+      <img class="lightbox-image" src="" alt="">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </section>
+
+  <section id="video" class="section">
+    <h2>Video</h2>
+    <div id="video-container"></div>
+  </section>
+
+  <section id="features" class="section">
+    <h2>Ficha de la propiedad</h2>
+    <div class="features-grid" id="features-grid"></div>
+  </section>
+
+  <section id="description" class="section">
+    <h2>Descripción y Amenidades</h2>
+    <p id="property-description"></p>
+    <ul id="amenities-list" class="amenities-list"></ul>
+  </section>
+
+  <section id="location" class="section">
+    <h2>Ubicación</h2>
+    <div id="map-container"></div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contacto</h2>
+    <form id="contact-form">
+      <div class="form-group">
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Teléfono</label>
+        <input type="tel" id="phone" name="phone">
+      </div>
+      <div class="form-group">
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+      </div>
+      <!-- honeypot antispam -->
+      <div style="display:none;">
+        <label>Comments</label>
+        <input type="text" name="comments">
+      </div>
+      <div class="form-group">
+        <label><input type="checkbox" id="consent" required> Acepto la política de privacidad</label>
+      </div>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+    <div id="form-status" class="form-status"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Francisco San Martín Gajardo. Todos los derechos reservados.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

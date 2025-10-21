@@ -1,0 +1,31 @@
+{
+  "titulo": "Vendo mi Casa en Calera de Tango",
+  "subtitulo": "Amplia propiedad, excelente conectividad autopistas",
+  " valor tasación 2021 Banco Santander ": "UF 7313",
+  " precio venta 2025 ": "UF 6828",
+  "direccion": "Avda. Lonquen Sur Paradadero 19 Comuna Calera de Tango",
+  "metros_utiles": 180,
+  "metros_totales": 500,
+  "dormitorios": 4,
+  "banos": 5,
+  "estacionamientos": 3,
+  "piscina": 1,
+  "quincho": 1,
+  "contribuciones": "$ 90.000.-",
+  "amenities": [
+    "Piscina",
+    "Quincho",
+    "Jardín amplio",
+    "Cobertizos"
+  ],
+  "descripcion": "Casa de diseño exclusivo ubicada en Calera de Tango, sector Lonquén Sur, con 180 m² construidos en un terreno de 500 m². Cuenta con 4 dormitorios, 4 baños, amplia cocina, quincho, piscina y cobertizos. Propiedad moderna, luminosa y en excelente estado, con terminaciones de alta calidad y entorno residencial tranquilo con excelente conectividad hacia Santiago.",
+  "whatsapp": "https://wa.me/56982485178",
+  "maps_embed_url": "https://maps.app.goo.gl/ANdskQ5sDRZDsv6e6",
+  "video_mp4": "assets/video/video.mp4",
+  "video_youtube": "",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ]
+}
